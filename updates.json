@@ -1,1 +1,18 @@
-{"addons":{"reddit-toolbox@demilio5":{"updates":[]}}}
+{
+    "addons": {
+        "reddit-toolbox@demilio5": {
+            "updates": [
+                {
+                    "version": "8.0.0.16",
+                    "update_link": "https://github.com/demilio5/Toolbox-DEM-updates/releases/download/firefox-8.0.0.16/Toolbox-DEM-8.0.0.16.xpi",
+                    "update_hash": "sha256:810ac527eb27b38075053fe946f67673a175221808c69af4307de03d1f20b4b8",
+                    "applications": {
+                        "gecko": {
+                            "strict_min_version": "153.0"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
