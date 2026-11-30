@@ -17,4 +17,4 @@ If you choose to back up personal Toolbox settings, Toolbox sends them to the wi
 
 The extension sends no telemetry or moderation data to the fork maintainer. Firefox private windows are excluded from the extension.
 
-The source code and manifest are available in the fork's repository. The installed Firefox package is named `reddit-toolbox@demilio5.xpi` in your Firefox profile's `extensions` directory.
+The installed Firefox package is named `reddit-toolbox@demilio5.xpi` in your Firefox profile's `extensions` directory.
