@@ -341,6 +341,16 @@
                             "strict_min_version": "153.0"
                         }
                     }
+                },
+                {
+                    "version": "8.0.0.62",
+                    "update_link": "https://github.com/demilio5/Toolbox-DEM-updates/releases/download/firefox-8.0.0.62/Toolbox-DEM-8.0.0.62.xpi",
+                    "update_hash": "sha256:9e5679128253eed8328984dee20df8f0469e760128ce2d062047b2208353fbe2",
+                    "applications": {
+                        "gecko": {
+                            "strict_min_version": "153.0"
+                        }
+                    }
                 }
             ]
         }
